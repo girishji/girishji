@@ -2,7 +2,7 @@
   
 👋 Hi, I’m Girish — a software engineer working mainly in **C/C++** and **Python**.
 
-I contribute to both [Vim](https://www.vim.org/) and [Neovim](https://neovim.io/), primarily working on improving completion functionality and performance optimizations.
+I contributed to both [Vim](https://www.vim.org/) and [Neovim](https://neovim.io/), primarily working on improving completion functionality and performance optimizations.
 
 Highlights of my contributions:
  
