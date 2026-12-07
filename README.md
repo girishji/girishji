@@ -1,5 +1,5 @@
 
-👋 Hi, I’m Girish — a software engineer working mainly in **C/C++**, **Python**, and **R**.
+👋 Hi, I’m Girish — a software engineer working mainly in **C/C++**, **Python**, with occasional work in **R**.
 
 I build fast, low-overhead software tools and contribute to open-source projects, with recent work focused on **Vim** and **Neovim** completion systems and a CRAN-published **R interface to Google's RE2** regular expression engine.
 
@@ -22,26 +22,6 @@ I contribute to [Vim](https://www.vim.org/) and [Neovim](https://neovim.io/), pr
 ### R Interface to Google RE2
 
 - **[girishji/re2](https://github.com/girishji/re2/tree/main)** (also available on [CRAN](https://cran.r-project.org/package=re2)): An `Rcpp`/C++ wrapper around Google's **RE2** finite-automata regular expression library, providing a `stringr`-style API (`re2_detect`, `re2_match`, `re2_locate`, `re2_replace`, `re2_split`, and compiled patterns via `re2_regexp`) with predictable performance and protection against backtracking blowup.
-
-
-
-  
-👋 Hi, I’m Girish — a software engineer working mainly in **C/C++** and **Python**.
-
-I contributed to both [Vim](https://www.vim.org/) and [Neovim](https://neovim.io/), primarily working on improving completion functionality and performance optimizations.
-
-Highlights of my contributions:
- 
-- Insert mode **autocompletion** (`:help ins-autocompletion`) [[1](https://github.com/vim/vim/pull/17812), [2](https://github.com/vim/vim/pull/17960), [3](https://github.com/vim/vim/pull/17967), [4](https://github.com/vim/vim/pull/18387)]  
-- Support for **external completion sources** (e.g. LSP) [[1](https://github.com/vim/vim/pull/17065), [2](https://github.com/vim/vim/pull/17651), [3](https://github.com/vim/vim/pull/17396)]  
-- Command-line **autocompletion** and other enhancements (`:help cmdline-autocompletion`) [[1](https://github.com/vim/vim/pull/17806), [2](https://github.com/vim/vim/pull/16759), [3](https://github.com/vim/vim/pull/17115)]  
-- Completion for **search** and **replace** commands (`/`, `?`, `s`, `g`, `v`, etc.) [[1](https://github.com/vim/vim/pull/17570), [2](https://github.com/vim/vim/pull/17667)]
-- Integration of **fuzzy** matching algorithm [[1](https://github.com/vim/vim/pull/17900)]  
-- Usability improvements to _completion menu_ [[1](https://github.com/vim/vim/pull/17076), [2](https://github.com/vim/vim/pull/17087)]
-- Cosmetic improvements to _completion menu_ [[1](https://github.com/vim/vim/pull/18486), [2](https://github.com/vim/vim/pull/18487)]
-
-
-
 
 
 
